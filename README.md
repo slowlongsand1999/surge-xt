@@ -123,3 +123,4 @@ Right-click the oscillator panel header and choose the reset option for that osc
 Surge Xt is developed by the Surge Synth Team and distributed under the GPL v3 license. Windows, VST3, and CLAP are trademarks of their respective owners. Surge Xt is not affiliated with any DAW or hardware vendor mentioned here.
 
 <!-- m:62c8532d3a -->
+
